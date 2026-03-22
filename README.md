@@ -42,14 +42,44 @@
 
 ## ビジュアル
 
+実装済み UI のスクリーンショット（`npm run dev` 起動中に **1280×900** 相当でキャプチャ）。
+
 <div align="center">
 
-<!-- Profile-style card strip: replace with your own screenshots when ready -->
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=gradient&customColorList=14,18,22&height=160&section=header&text=UI%20Preview&fontSize=28&fontColor=f5f3ff&fontAlignY=55&desc=Replace%20with%20repo%20screenshots%20%E2%86%92%20docs%2Fassets%2F&descSize=14&descAlignY=75&descColor=94a3b8" alt="UI preview placeholder" width="92%" />
+### ホーム · ハブ
+
+ガラスカードで各モードへ。下部は常時ドックナビ。
+
+<img src="docs/assets/home.png" alt="Chill Space ホーム画面 — ハブと下部ナビ" width="92%" />
 
 <br />
 
-<sub>本番用キャプチャは <code>docs/assets/</code> に置き、上のプレースホルダを差し替えると「プロダクトページ」感がさらに上がります。</sub>
+### 各モード
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <b>呼吸</b><br />
+      <sub>箱呼吸 4–2–4–2 · オーブ</sub><br /><br />
+      <img src="docs/assets/breathe.png" alt="呼吸画面" width="100%" />
+    </td>
+    <td width="50%" align="center" valign="top">
+      <b>フォーカス</b><br />
+      <sub>プリセット · リング表示</sub><br /><br />
+      <img src="docs/assets/focus.png" alt="フォーカス画面" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <br />
+      <b>ことば</b><br />
+      <sub>今日の一行 · メッセージリスト</sub><br /><br />
+      <img src="docs/assets/words.png" alt="ことば画面" width="92%" />
+    </td>
+  </tr>
+</table>
+
+<sub>キャプチャ更新時は <code>docs/assets/</code> の PNG を差し替えれば README も自動的に追随します。</sub>
 
 </div>
 
@@ -111,6 +141,8 @@ flowchart TB
 
 ```
 chill-app/
+├── docs/
+│   └── assets/                 # README 用スクリーンショット（PNG）
 ├── src/
 │   ├── app/
 │   │   ├── layout.tsx          # ルートレイアウト · メタデータ · フォント
